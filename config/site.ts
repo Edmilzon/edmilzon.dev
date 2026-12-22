@@ -12,7 +12,7 @@ export const siteConfig: SiteConfig = {
     location: "Cochabamba, Bolivia",
     university: "Universidad Mayor de San Simón (UMSS)",
     role: "Desarrollador de software",
-    semester: "8.º semestre",
+    semester: "9.º semestre",
     expectedGraduation: "2027",
   },
   links: {
@@ -24,7 +24,7 @@ export const siteConfig: SiteConfig = {
     {
       company: "Soft-Craft-Bol",
       role: "Desarrollador de software",
-      period: "Julio–noviembre de 2026",
+      period: "Julio–diciembre de 2026",
       summary:
         "Desarrollé software para farmacia, autopartes, cafetería y una plataforma multitienda, colaborando en interfaces, APIs, puntos de venta, compras e inventario.",
       areas: [
@@ -75,6 +75,59 @@ export const siteConfig: SiteConfig = {
     },
   ],
   projects: [
+    {
+      title: "Lema",
+      category: "Web · importaciones",
+      description:
+        "Plataforma de importaciones con perfiles de administrador, importador y comprador: catálogo con imágenes, pedidos con estados, cargas con trazabilidad y posiciones en el mapa, y reportes operativos. Proyecto de grado. Los repositorios son privados.",
+      stack: ["Angular", "Spring Boot", "Java 21", "PostgreSQL", "Flyway", "Docker"],
+      status: "En desarrollo",
+      links: [],
+    },
+    {
+      title: "MicroRestore AI",
+      category: "IA · hackatón",
+      description:
+        "Reconstrucción de imágenes de microscopía con incertidumbre por píxel para el Microscopy Hackathon 2026 (reto «Trust the Fill»). 122 imágenes evaluadas en el servidor oficial: NRMSE 0,055 y cobertura del 90 % en 0,890, con estimadores clásicos y sin redes neuronales.",
+      stack: ["TypeScript", "JavaScript", "Vite", "Node.js", "Vercel", "GitHub Actions"],
+      status: "Hackatón terminada",
+      links: [
+        {
+          label: "Repositorio",
+          url: "https://github.com/Edmilzon/microrestore",
+        },
+        {
+          label: "Demo",
+          url: "https://microrestore-frontend.vercel.app",
+        },
+      ],
+    },
+    {
+      title: "Vitals from Camera",
+      category: "Escritorio · IA",
+      description:
+        "App de escritorio que mide pulso y frecuencia respiratoria en vivo con la cámara web mediante el SDK SmartSpectra de Presage, con consentimiento explícito y sin grabar video. Hecha para el Presage Challenge.",
+      stack: ["Electron", "JavaScript", "SmartSpectra SDK"],
+      links: [
+        {
+          label: "Repositorio",
+          url: "https://github.com/Edmilzon/presage-challenge",
+        },
+      ],
+    },
+    {
+      title: "PC Telemetry Deck",
+      category: "Windows · web",
+      description:
+        "Panel de telemetría en el navegador del móvil: CPU, GPU, RAM, red y FPS en tiempo real desde un ejecutable único de Windows. Consumo medido de alrededor del 0,1 % de CPU.",
+      stack: ["C#", ".NET", "WebSocket", "HTML"],
+      links: [
+        {
+          label: "Repositorio",
+          url: "https://github.com/Edmilzon/PcTelemetryDeck",
+        },
+      ],
+    },
     {
       title: "Admin Recursos PC",
       category: "Android · Windows",
@@ -155,12 +208,12 @@ export const siteConfig: SiteConfig = {
       ],
     },
     {
-      title: "Administración financiera",
-      category: "Android · en desarrollo",
+      title: "Nexo Finanzas",
+      category: "Android · finanzas",
       description:
-        "Aplicación Android nativa con Kotlin, Jetpack Compose y autenticación con Neon. La persistencia de movimientos y las consultas financieras siguen en desarrollo; aún no está preparada para datos financieros reales.",
-      stack: ["Kotlin", "Jetpack Compose", "Neon Auth"],
-      status: "Proyecto en desarrollo",
+        "Aplicación Android nativa para registrar ingresos y gastos compartidos, con resúmenes por categoría, presupuestos, movimientos recurrentes y exportación. Funciona sin conexión con cola de sincronización y guarda la sesión cifrada con Android Keystore.",
+      stack: ["Kotlin", "Jetpack Compose", "Neon Auth", "PostgreSQL"],
+      status: "Terminado",
       links: [
         {
           label: "Repositorio",
@@ -172,11 +225,11 @@ export const siteConfig: SiteConfig = {
   skills: [
     {
       category: "Backend y APIs",
-      items: ["Java", "Spring Boot", "NestJS", "Node.js", "APIs REST", "JWT", "WebSocket"],
+      items: ["Java", "Spring Boot", "NestJS", "Node.js", "Python", "APIs REST", "JWT", "WebSocket"],
     },
     {
       category: "Web y móvil",
-      items: ["TypeScript", "JavaScript", "React", "Next.js", "Flutter", "Dart", "Kotlin"],
+      items: ["TypeScript", "JavaScript", "Angular", "React", "Next.js", "Flutter", "Dart", "Kotlin"],
     },
     {
       category: "SQL y bases de datos",
@@ -184,16 +237,21 @@ export const siteConfig: SiteConfig = {
     },
     {
       category: "Linux y entrega",
-      items: ["Linux", "GitHub Actions", "Jenkins", "Cypress"],
+      items: ["Linux", "Docker", "GitHub Actions", "Jenkins", "Cypress"],
     },
   ],
   education: {
     degree: "Ingeniería en Sistemas",
     university: "Universidad Mayor de San Simón (UMSS)",
-    stage: "8.º semestre",
+    stage: "9.º semestre",
     expectedGraduation: "2027",
     complementary: [
       "Facilitador en varias actividades académicas de Linux · UMSS · 120 horas · abril de 2026",
+      "Enrutamiento de información en redes · UMSS · 20 horas · junio de 2026",
+      "Enrutamiento con Packet Tracer · UMSS · 20 horas · abril de 2026",
+      "Spring Boot y resolución de algoritmos · UMSS · 20 horas cada uno · 2024",
+      "Ethical Hacking · UMSS y CraamTec · 24 horas · febrero de 2024",
+      "Actualización en React · DTIC, UMSS · julio de 2024",
     ],
   },
 };
