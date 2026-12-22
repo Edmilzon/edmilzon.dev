@@ -22,6 +22,9 @@ export function Hero() {
               Angular. Estudio Ingeniería de Sistemas en la UMSS y me gradúo en
               2027.
             </p>
+            <p className="now">
+              Ahora: <b>construyendo Lema</b> con Angular y Spring Boot<i aria-hidden="true" />
+            </p>
             <div className="hero-actions">
               <a className="btn btn-solid" href={siteConfig.links.email}>
                 Escribirme <ArrowUpRight size={18} aria-hidden="true" />
@@ -37,6 +40,11 @@ export function Hero() {
 
           <figure className="portrait">
             <div className="portrait-frame">
+              <span className="scan" aria-hidden="true" />
+              <span className="corner tl" aria-hidden="true" />
+              <span className="corner tr" aria-hidden="true" />
+              <span className="corner bl" aria-hidden="true" />
+              <span className="corner br" aria-hidden="true" />
               <Image
                 src="/images/foto.jpeg"
                 alt="Retrato de Ariel Edmilzon Luna Tudela"

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Bricolage_Grotesque, Onest } from "next/font/google";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
+import { BackgroundCanvas } from "@/components/ui/BackgroundCanvas";
 import { siteConfig } from "@/config/site";
 import "./globals.css";
 
@@ -61,6 +62,8 @@ export default function RootLayout({
   return (
     <html lang="es" className={`${display.variable} ${body.variable}`}>
       <body>
+        <div aria-hidden="true" className="bg-grid" />
+        <BackgroundCanvas />
         <a className="skip-link" href="#main">Saltar al contenido</a>
         <Navbar />
         <main id="main">{children}</main>
