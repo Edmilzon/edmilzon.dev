@@ -1,15 +1,20 @@
 import type { Metadata } from "next";
-import { Hanken_Grotesk } from "next/font/google";
-import Script from "next/script";
+import { Bricolage_Grotesque, Onest } from "next/font/google";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { siteConfig } from "@/config/site";
 import "./globals.css";
-import "./styles/site.css";
 
-const hanken = Hanken_Grotesk({
-  variable: "--font-hanken",
+const display = Bricolage_Grotesque({
+  variable: "--font-display",
   subsets: ["latin"],
+  display: "swap",
+});
+
+const body = Onest({
+  variable: "--font-body",
+  subsets: ["latin"],
+  display: "swap",
 });
 
 export const metadata: Metadata = {
@@ -35,31 +40,35 @@ export const metadata: Metadata = {
     images: ["/opengraph-image"],
   },
   robots: { index: true, follow: true },
-  other: {
-    "site-kind": "other",
-    "page-type": "service",
-  },
+};
+
+const personJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: siteConfig.author.name,
+  jobTitle: siteConfig.author.role,
+  url: siteConfig.url,
+  email: siteConfig.author.email,
+  address: { "@type": "PostalAddress", addressLocality: "Cochabamba", addressCountry: "BO" },
+  alumniOf: { "@type": "CollegeOrUniversity", name: siteConfig.author.university },
+  sameAs: [siteConfig.links.github, siteConfig.links.linkedin],
+  knowsAbout: ["Java", "Spring Boot", "TypeScript", "React", "Angular", "NestJS", "PostgreSQL"],
 };
 
 export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html
-      lang="es"
-      className={hanken.variable}
-      data-type="service"
-      data-radius="soft"
-      data-buttons="arrow"
-      data-motion="live"
-    >
+    <html lang="es" className={`${display.variable} ${body.variable}`}>
       <body>
         <a className="skip-link" href="#main">Saltar al contenido</a>
         <Navbar />
         <main id="main">{children}</main>
         <Footer />
-        <Script src="/assets/system.js" strategy="afterInteractive" type="module" />
-        <Script src="/assets/motion/motion.js" strategy="afterInteractive" type="module" />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+        />
       </body>
     </html>
   );

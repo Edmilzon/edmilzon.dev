@@ -1,14 +1,15 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { siteConfig } from "@/config/site";
 
 const navLinks = [
-  { href: "#experiencia", label: "Experiencia" },
-  { href: "#proyectos", label: "Proyectos" },
-  { href: "#tecnologias", label: "Tecnologías" },
-  { href: "#formacion", label: "Formación" },
+  { href: "/#experiencia", label: "Experiencia" },
+  { href: "/#proyectos", label: "Proyectos" },
+  { href: "/#tecnologias", label: "Tecnologías" },
+  { href: "/#formacion", label: "Formación" },
 ];
 
 export function Navbar() {
@@ -17,10 +18,9 @@ export function Navbar() {
   return (
     <header className="site-header">
       <div className="wrap site-header-inner">
-        <a className="site-brand" href="/#inicio" onClick={() => setOpen(false)}>
-          <span className="site-brand-mark" aria-hidden="true">AL</span>
-          <span>Ariel Luna</span>
-        </a>
+        <Link className="brand" href="/#inicio" onClick={() => setOpen(false)}>
+          Ariel Luna
+        </Link>
 
         <nav
           aria-label="Navegación principal"
@@ -28,17 +28,15 @@ export function Navbar() {
           id="primary-navigation"
         >
           {navLinks.map((link) => (
-            <a href={`/${link.href}`} key={link.href} onClick={() => setOpen(false)}>
+            <Link href={link.href} key={link.href} onClick={() => setOpen(false)}>
               {link.label}
-            </a>
+            </Link>
           ))}
-          <a className="mobile-contact-link" href="/#contacto" onClick={() => setOpen(false)}>
-            Contacto
-          </a>
+          <Link href="/#contacto" onClick={() => setOpen(false)}>Contacto</Link>
         </nav>
 
-        <a className="header-cta" href={siteConfig.links.email}>
-          Hablemos <span aria-hidden="true">↗</span>
+        <a className="btn btn-solid btn-sm" href={siteConfig.links.email}>
+          Escribirme
         </a>
 
         <button
@@ -49,7 +47,7 @@ export function Navbar() {
           onClick={() => setOpen((current) => !current)}
           type="button"
         >
-          {open ? <X size={21} /> : <Menu size={21} />}
+          {open ? <X size={22} /> : <Menu size={22} />}
         </button>
       </div>
     </header>

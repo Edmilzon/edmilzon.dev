@@ -10,6 +10,7 @@ export interface Project {
   stack: string[];
   links: ProjectLink[];
   status?: string;
+  featured?: boolean;
 }
 
 export interface ExperienceArea {

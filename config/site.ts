@@ -4,7 +4,7 @@ export const siteConfig: SiteConfig = {
   name: "Ariel Edmilzon Luna Tudela",
   title: "Ariel Edmilzon Luna Tudela — Desarrollador de software",
   description:
-    "Portafolio de Ariel Edmilzon Luna Tudela, desarrollador de software en Cochabamba, Bolivia y disponible para nuevas oportunidades. Experiencia con Java, Spring Boot, React, TypeScript, NestJS, Flutter y PostgreSQL.",
+    "Portafolio de Ariel Edmilzon Luna Tudela, desarrollador de software full stack en Cochabamba, Bolivia, disponible ahora. Java, Spring Boot, React, Angular, TypeScript, NestJS y PostgreSQL.",
   url: "https://edmilzon-dev.vercel.app",
   author: {
     name: "Ariel Edmilzon Luna Tudela",
@@ -77,6 +77,7 @@ export const siteConfig: SiteConfig = {
   projects: [
     {
       title: "Lema",
+      featured: true,
       category: "Web · importaciones",
       description:
         "Plataforma de importaciones con perfiles de administrador, importador y comprador: catálogo con imágenes, pedidos con estados, cargas con trazabilidad y posiciones en el mapa, y reportes operativos. Proyecto de grado. Los repositorios son privados.",
@@ -86,6 +87,7 @@ export const siteConfig: SiteConfig = {
     },
     {
       title: "MicroRestore AI",
+      featured: true,
       category: "IA · hackatón",
       description:
         "Reconstrucción de imágenes de microscopía con incertidumbre por píxel para el Microscopy Hackathon 2026 (reto «Trust the Fill»). 122 imágenes evaluadas en el servidor oficial: NRMSE 0,055 y cobertura del 90 % en 0,890, con estimadores clásicos y sin redes neuronales.",
@@ -144,6 +146,7 @@ export const siteConfig: SiteConfig = {
     },
     {
       title: "CDCI",
+      featured: true,
       category: "Web · DevOps",
       description:
         "Plataforma para gestionar proyectos, miembros, permisos y auditoría, con flujos de CI/CD y releases. Las ejecuciones reales requieren configurar el runner Docker y la GitHub App.",
@@ -175,6 +178,7 @@ export const siteConfig: SiteConfig = {
     },
     {
       title: "Eco Bocado",
+      featured: true,
       category: "App móvil · API",
       description:
         "Desarrollé la aplicación móvil y su API para publicar excedentes de comida con descuento y vigencia, confirmar pedidos, coordinar el recojo y enviar avisos de preparación.",

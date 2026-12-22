@@ -3,21 +3,24 @@ import { siteConfig } from "@/config/site";
 
 export function Contact() {
   return (
-    <section className="section contact-section ground-inverse" id="contacto">
-      <div className="wrap contact-inner">
-        <div>
-          <p className="eyebrow">Contacto</p>
-          <h2>
-            Hagamos que tu próximo proyecto <span className="display-accent">avance.</span>
-          </h2>
-          <p>
-            Si tienes un proceso que mejorar, una idea que validar o un producto
-            que construir, conversemos.
-          </p>
+    <section className="contact" id="contacto">
+      <div className="wrap">
+        <h2>Puedo empezar pronto. Hablemos.</h2>
+        <p>
+          Busco un puesto de desarrollo de software o de inteligencia artificial.
+          Escríbeme y te respondo rápido.
+        </p>
+        <div className="contact-actions">
+          <a className="btn btn-solid" href={siteConfig.links.email}>
+            {siteConfig.author.email} <ArrowUpRight size={18} aria-hidden="true" />
+          </a>
+          <a className="btn btn-line" href={siteConfig.links.linkedin} target="_blank" rel="noreferrer">
+            LinkedIn
+          </a>
+          <a className="btn btn-line" href={siteConfig.links.github} target="_blank" rel="noreferrer">
+            GitHub
+          </a>
         </div>
-        <a className="btn btn--primary btn--xl" href={siteConfig.links.email}>
-          {siteConfig.author.email} <ArrowUpRight size={17} aria-hidden="true" />
-        </a>
       </div>
     </section>
   );
