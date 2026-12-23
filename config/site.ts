@@ -4,7 +4,7 @@ export const siteConfig: SiteConfig = {
   name: "Ariel Edmilzon Luna Tudela",
   title: "Ariel Edmilzon Luna Tudela — Desarrollador de software",
   description:
-    "Portafolio de Ariel Edmilzon Luna Tudela, desarrollador de software full stack en Cochabamba, Bolivia, disponible ahora. Java, Spring Boot, React, Angular, TypeScript, NestJS y PostgreSQL.",
+    "Portafolio de Ariel Edmilzon Luna Tudela, desarrollador de software full stack en Cochabamba, Bolivia, disponible para empleo y para desarrollar sistemas a medida. Java, Spring Boot, React, Angular, TypeScript, NestJS y PostgreSQL.",
   url: "https://edmilzon-dev.vercel.app",
   author: {
     name: "Ariel Edmilzon Luna Tudela",
@@ -17,7 +17,7 @@ export const siteConfig: SiteConfig = {
   },
   links: {
     github: "https://github.com/Edmilzon",
-    linkedin: "https://www.linkedin.com/in/edmilzon-tudela-5ab03b40b",
+    linkedin: "https://www.linkedin.com/in/edmilzon-tudela/",
     email: "mailto:edmilzon.luna@gmail.com",
   },
   experience: [

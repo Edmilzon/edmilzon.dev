@@ -7,8 +7,10 @@ export function Contact() {
       <div className="wrap">
         <h2>Puedo empezar pronto. Hablemos.</h2>
         <p>
-          Busco un puesto de desarrollo de software o de inteligencia artificial.
-          Escríbeme y te respondo rápido.
+          Estoy disponible para un puesto de desarrollo de software o de
+          inteligencia artificial, y también desarrollo sistemas a medida para
+          negocios y equipos: ventas, compras, inventario, pedidos y paneles de
+          control. Escríbeme y te respondo rápido.
         </p>
         <div className="contact-actions">
           <a className="btn btn-solid" href={siteConfig.links.email}>
